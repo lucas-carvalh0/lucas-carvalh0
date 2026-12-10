@@ -11,7 +11,7 @@ My name is Lucas de Carvalho Barbosa, and I am a student of Systems Analysis and
 #
 
 
-<img align="right" alt="" height="250px" src="./src/apenasumshow.gif">
+<img align="right" alt="" height="200px" src="./src/apenasumshow.gif">
 
 
 
@@ -24,6 +24,9 @@ My name is Lucas de Carvalho Barbosa, and I am a student of Systems Analysis and
 
 [![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=gmail&logoColor=FF00F6&color:FFF)](https://mail.google.com/mail/?view=cm&fs=1&to=lucas.carvalho200608@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=FF00F6&color:FFF)](https://www.linkedin.com/in/lucas-carvalhoo)
+
+
+
 
 
 <h3 align="left">My Stack </h3>
