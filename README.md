@@ -39,14 +39,6 @@ My name is Lucas de Carvalho Barbosa, and I am a student of Systems Analysis and
 </p>
 
 
-  <img
-    align="left"
-    alt="Top Languages"
-    height="200"
-    src="https://github-readme-stats-two-omega-43.vercel.app/api/top-langs/?username=lucas-carvalh0&layout=compact&custom_title=Stack&langs_count=8&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff"
-  />
-</p>
-
 <br clear="all"/>
 
 <picture align="center">
