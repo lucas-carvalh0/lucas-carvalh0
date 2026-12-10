@@ -41,8 +41,6 @@ My name is Lucas de Carvalho Barbosa, and I am a student of Systems Analysis and
 
 <br/>
 
-<h3 align="left">GitHub Stats</h3>
-
 <p>
   <img
     align="left"
