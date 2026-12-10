@@ -1,7 +1,7 @@
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Bungee&size=30&pause=1000&color=8B5CF6&center=true&vCenter=true&random=false&width=700&lines=bem+vindos+ao+meu+perfil" alt="Typing SVG">
-  </a>
+ <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=WELCOME+TO+MY+PROFILE" alt="Typing SVG" />
+ </a>
 </div>
 
 #
@@ -49,3 +49,13 @@ My name is Lucas de Carvalho Barbosa, and I am a student of Systems Analysis and
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lucas-carvalh0/lucas-carvalh0/output/github-contribution-grid-snake-dark.svg">
   <img align="center" alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/lucas-carvalh0/lucas-carvalh0/output/github-contribution-grid-snake.svg">
 </picture>
+
+<h3 align="center">
+  "Once you do the hard stuff, it becomes not that hard."
+</h3>
+
+<p align="center">
+  — Rigby | Regular Show
+</p>
+
+
