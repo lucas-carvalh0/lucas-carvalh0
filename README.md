@@ -11,7 +11,8 @@ My name is Lucas de Carvalho Barbosa, and I am a student of Systems Analysis and
 #
 
 
-<img align="right" alt="" height="200px" src="./src/apenasumshow.gif">
+<img align="right" alt="" height="200px" src="./src/regular show mordecai GIF by Cartoon Network EMEA.gif
+">
 
 
 
